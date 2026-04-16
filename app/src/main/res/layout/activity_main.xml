@@ -7,39 +7,46 @@
 
     <EditText
         android:id="@+id/etNome"
-        android:hint="Nome do Produto"
+        android:hint="@string/nome_produto"
+        android:inputType="textPersonName"
+        android:autofillHints="name"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"/>
 
     <EditText
         android:id="@+id/etCodigo"
-        android:hint="Código"
+        android:hint="@string/codigo"
+        android:inputType="text"
+        android:autofillHints="username"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"/>
 
     <EditText
         android:id="@+id/etPreco"
-        android:hint="Preço"
+        android:hint="@string/preco"
         android:inputType="numberDecimal"
+        android:autofillHints="none"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"/>
 
     <EditText
         android:id="@+id/etQuantidade"
-        android:hint="Quantidade"
+        android:hint="@string/quantidade"
         android:inputType="number"
+        android:autofillHints="none"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"/>
 
     <Button
         android:id="@+id/btnSalvar"
-        android:text="Salvar"
+        android:text="@string/salvar"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"/>
 
     <Button
         android:id="@+id/btnVerProdutos"
-        android:text="Ver Produtos"
+        android:text="@string/ver_produtos"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"/>
+
 </LinearLayout>
